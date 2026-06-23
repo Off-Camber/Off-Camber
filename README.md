@@ -13,10 +13,10 @@ actually work.
 
 ## What I believe
 
-- Quality is the product, not a phase.
-- Predictable beats clever.
-- Evidence over vibes.
-- Open by default.
+- Quality is our process
+- Predictability and repeatability in a market where probabilsitic is dominating
+- Evidence first
+- Open always
 
 ## Find me
 
